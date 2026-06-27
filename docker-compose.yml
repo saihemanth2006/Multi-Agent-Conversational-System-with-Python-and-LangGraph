@@ -1,0 +1,21 @@
+# ============================================================
+# Multi-Agent Conversational System - Docker Compose
+# ============================================================
+# Run with real API:    docker compose up --build
+# Run with mock agents: docker compose run multi-agent-system python example.py --mock
+#
+# This builds the image, loads .env for API keys, and executes example.py.
+# ============================================================
+
+services:
+  multi-agent-system:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: multi-agent-system
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONPATH=/app
