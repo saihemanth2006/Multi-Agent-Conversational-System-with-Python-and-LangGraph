@@ -1,0 +1,17 @@
+# Multi-Agent Conversational System - Dependencies
+# ================================================
+
+# LLM Provider - Google Gemini
+google-generativeai>=0.8.0
+
+# Orchestration Framework - LangGraph
+langgraph>=0.2.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# Retry logic for LLM API calls
+tenacity>=8.2.0
+
+# Testing
+pytest>=7.4.0
